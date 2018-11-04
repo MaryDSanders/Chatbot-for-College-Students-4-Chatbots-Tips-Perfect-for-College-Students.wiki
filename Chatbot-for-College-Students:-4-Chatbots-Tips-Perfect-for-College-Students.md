@@ -1,5 +1,3 @@
-Chatbot for College Students: 4 Chatbots Tips Perfect for College Students
-
 Chatbots are becoming permanent fixtures on a lot of university and college websites. For the most part, though, they tend to be seen as lead generators — a form of virtual staff that can help ‘recruit’ new students by sending them information and encouraging them to apply for a particular course.
 
 But to think that the role of a higher education chatbot ends here would be a mistake. Chatbots wear many other hats, especially when it comes to assisting college students. They can actually contribute in tons of ways even after the admission process is complete. Here are some tips on how to use online chatbots to create a better campus experience for your students.
