@@ -28,7 +28,7 @@ And the chatbot can give them their options. Like for example, it can tell them,
 Or if there are any course-specific rules, it can ask the student for the name of their course and subject, and give them the relevant information.
 
 While building chatbots for college students, it is important that you create the chat script around their needs and concerns. So for example, things like “Knowing what to do when missing an exam”, “How to check your fee payment status”, and “Knowing your current GPA and how to improve it”, could be built into the menu of options that your online chatbot offers your students when they visit your website.
-
+![](https://cdn-images-1.medium.com/max/800/1*SXnv7PpNaH8_A9I4h1wA2w.jpeg)
 
 3. Turn it into a campus guide.
 
